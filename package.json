@@ -9,15 +9,15 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.35.1",
+    "@clerk/nextjs": "^6.39.3",
     "@supabase/ssr": "^0.7.0",
     "@supabase/supabase-js": "^2.81.1",
     "@tanstack/react-query": "^5.90.10",
-    "axios": "^1.13.2",
-    "next": "16.0.7",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "resend": "^6.4.2",
+    "axios": "^1.23.0",
+    "next": "16.4.6",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "resend": "^6.51.2",
     "yahoo-finance2": "^3.10.2",
     "zustand": "^5.0.8"
   },
